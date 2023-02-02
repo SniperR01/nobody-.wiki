@@ -2,6 +2,6 @@
 
 <html>
 <body>
-<p> I'm nobody let's learn about the hack </p><br> tomorrow I will to learn you and anybody wants to learn <strong>the hacking</strong> 
+<p> I'm nobody let's learn about <strong>the hack</strong> </p><br> tomorrow I will to learn you and anybody wants to learn <strong>the hacking</strong> 
 </body>
 </html>
